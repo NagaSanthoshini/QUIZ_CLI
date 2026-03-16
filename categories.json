@@ -1,0 +1,431 @@
+{
+  "categories": [
+    {
+      "id": 1,
+      "name": "Programming",
+      "topics": [
+        {
+          "id": 1,
+          "name": "C++",
+          "questions": [
+            {
+              "id": 1,
+              "text": "Which of the following is a correct way to declare pointer in c++?",
+              "options": [
+                {"id": 1, "text": "int *p;"},
+                {"id": 2, "text": "int p;"},
+                {"id": 3, "text": "int &p;"},
+                {"id": 4, "text": "pointer<int> p;"}
+              ],
+              "answer_id": 1
+            },
+            {
+              "id": 2,
+              "text": "What is the size of the int in most 64-bit systems?",
+              "options": [
+                {"id": 5, "text": "2 bytes"},
+                {"id": 6, "text": "4 bytes"},
+                {"id": 7, "text": "8 bytes"},
+                {"id": 8, "text": "Depends on compiler"}
+              ],
+              "answer_id": 8
+            },
+            {
+              "id": 3,
+              "text": "Which operator is used for scope resolution?",
+              "options": [
+                {"id": 9, "text": "::"},
+                {"id": 10, "text": "."},
+                {"id": 11, "text": "->"},
+                {"id": 12, "text": ":::"}
+              ],
+              "answer_id": 9
+            },
+            {
+              "id": 4,
+              "text": "Which of the following is a c++ access specifier?",
+              "options": [
+                {"id": 13, "text": "private"},
+                {"id": 14, "text": "protected"},
+                {"id": 15, "text": "public"},
+                {"id": 16, "text": "All of the above"}
+              ],
+              "answer_id": 16
+            },
+            {
+              "id": 5,
+              "text": "Which feature allows a function to have the same name with different parameters?",
+              "options": [
+                {"id": 17, "text": "Overloading"},
+                {"id": 18, "text": "Overriding"},
+                {"id": 19, "text": "Encapsulation"},
+                {"id": 20, "text": "Inheritance"}
+              ],
+              "answer_id": 17
+            },
+            {
+              "id": 6,
+              "text": "Which is used to allocate memory dynamically in c++?",
+              "options": [
+                {"id": 21, "text": "malloc()"},
+                {"id": 22, "text": "new"},
+                {"id": 23, "text": "alloc()"},
+                {"id": 24, "text": "create()"}
+              ],
+              "answer_id": 22
+            },
+            {
+              "id": 7,
+              "text": "What is the correct Syntax to define a class in c++?",
+              "options": [
+                {"id": 25, "text": "class MyClass { };"},
+                {"id": 26, "text": "class MyClass();"},
+                {"id": 27, "text": "class MyClass[];"},
+                {"id": 28, "text": "MyClass class { };"} 
+              ],
+              "answer_id": 25
+            }
+          ]
+        },
+        {
+          "id": 2,
+          "name": "Java",
+          "questions": [
+            {
+              "id": 8,
+              "text": "Which of the following is the correct way to start the main method in Java?",
+              "options": [
+                {"id": 29, "text": "public static void main(String[] args)"},
+                {"id": 30, "text": "public void main(String[] args)"},
+                {"id": 31, "text": "static void main(String args)"},
+                {"id": 32, "text": "void main(String[] args)"}
+              ],
+              "answer_id": 29
+            },
+            {
+              "id": 9,
+              "text": "Which keyword is used to inherit a class in Java?",
+              "options": [
+                {"id": 33, "text": "extends"},
+                {"id": 34, "text": "implements"},
+                {"id": 35, "text": "inherits"},
+                {"id": 36, "text": "super"}
+              ],
+              "answer_id": 33
+            },
+            {
+              "id": 10,
+              "text": "Which of these is a Java primitive type?",
+              "options": [
+                {"id": 37, "text": "int"},
+                {"id": 38, "text": "String"},
+                {"id": 39, "text": "ArrayList"},
+                {"id": 40, "text": "Object"}
+              ],
+              "answer_id": 37
+            },
+            {
+              "id": 11,
+              "text": "Which method is used to start a thread in Java?",
+              "options": [
+                {"id": 41, "text": "run()"},
+                {"id": 42, "text": "start()"},
+                {"id": 43, "text": "init()"},
+                {"id": 44, "text": "execute()"}
+              ],
+              "answer_id": 42
+            },
+            {
+              "id": 12,
+              "text": "Which keyword is used to prevent inheritance of a class?",
+              "options": [
+                {"id": 45, "text": "final"},
+                {"id": 46, "text": "static"},
+                {"id": 47, "text": "abstract"},
+                {"id": 48, "text": "private"}
+              ],
+              "answer_id": 45
+            },
+            {
+              "id": 13,
+              "text": "Which of the following is used to handle exceptions in Java?",
+              "options": [
+                {"id": 49, "text": "try-catch"},
+                {"id": 50, "text": "if-else"},
+                {"id": 51, "text": "switch-case"},
+                {"id": 52, "text": "throw"}
+              ],
+              "answer_id": 49
+            },
+            {
+              "id": 14,
+              "text": "Which of these is used to create a constant in Java?",
+              "options": [
+                {"id": 53, "text": "final"},
+                {"id": 54, "text": "const"},
+                {"id": 55, "text": "static final"},
+                {"id": 56, "text": "immutable"}
+              ],
+              "answer_id": 55
+            }
+          ]
+        },
+        {
+          "id": 3,
+          "name": "C",
+          "questions": [
+            {
+              "id": 15,
+              "text": "Which header file is needed for printf function?",
+              "options": [
+                {"id": 57, "text": "#include <stdio.h>"},
+                {"id": 58, "text": "#include <conio.h>"},
+                {"id": 59, "text": "#include <stdlib.h>"},
+                {"id": 60, "text": "#include <string.h>"}
+              ],
+              "answer_id": 57
+            },
+            {
+              "id": 16,
+              "text": "Which operator is used to get the address of a variable?",
+              "options": [
+                {"id": 61, "text": "&"},
+                {"id": 62, "text": "*"},
+                {"id": 63, "text": "%"},
+                {"id": 64, "text": "$"}
+              ],
+              "answer_id": 61
+            },
+            {
+              "id": 17,
+              "text": "Which of these is a loop in C?",
+              "options": [
+                {"id": 65, "text": "for"},
+                {"id": 66, "text": "while"},
+                {"id": 67, "text": "do-while"},
+                {"id": 68, "text": "All of the above"}
+              ],
+              "answer_id": 68
+            },
+            {
+              "id": 18,
+              "text": "Which of these is used for comments in C?",
+              "options": [
+                {"id": 69, "text": "// and /* */"},
+                {"id": 70, "text": "# and /* */"},
+                {"id": 71, "text": "/* */ only"},
+                {"id": 72, "text": "--"}
+              ],
+              "answer_id": 69
+            },
+            {
+              "id": 19,
+              "text": "Which keyword is used to define a constant in C?",
+              "options": [
+                {"id": 73, "text": "const"},
+                {"id": 74, "text": "final"},
+                {"id": 75, "text": "define"},
+                {"id": 76, "text": "immutable"}
+              ],
+              "answer_id": 73
+            },
+            {
+              "id": 20,
+              "text": "Which of these is used to allocate memory dynamically?",
+              "options": [
+                {"id": 77, "text": "malloc()"},
+                {"id": 78, "text": "calloc()"},
+                {"id": 79, "text": "Both of the above"},
+                {"id": 80, "text": "alloc()"}
+              ],
+              "answer_id": 79
+            },
+            {
+              "id": 21,
+              "text": "Which function is used to read a string from the user?",
+              "options": [
+                {"id": 81, "text": "scanf()"},
+                {"id": 82, "text": "gets()"},
+                {"id": 83, "text": "read()"},
+                {"id": 84, "text": "input()"}
+              ],
+              "answer_id": 82
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "name": "General Knowledge",
+      "topics": [
+        {
+          "id": 4,
+          "name": "History",
+          "questions": [
+            {
+              "id": 22,
+              "text": "Who was the first President of the United States?",
+              "options": [
+                {"id": 85, "text": "George Washington"},
+                {"id": 86, "text": "Abraham Lincoln"},
+                {"id": 87, "text": "Thomas Jefferson"},
+                {"id": 88, "text": "John Adams"}
+              ],
+              "answer_id": 85
+            },
+            {
+              "id": 23,
+              "text": "In which year did World War II end?",
+              "options": [
+                {"id": 89, "text": "1945"},
+                {"id": 90, "text": "1939"},
+                {"id": 91, "text": "1918"},
+                {"id": 92, "text": "1950"}
+              ],
+              "answer_id": 89
+            },
+            {
+              "id": 24,
+              "text": "Which empire built the Colosseum?",
+              "options": [
+                {"id": 93, "text": "Roman Empire"},
+                {"id": 94, "text": "Greek Empire"},
+                {"id": 95, "text": "Ottoman Empire"},
+                {"id": 96, "text": "Persian Empire"}
+              ],
+              "answer_id": 93
+            },
+            {
+              "id": 25,
+              "text": "Who was known as the Iron Lady?",
+              "options": [
+                {"id": 97, "text": "Margaret Thatcher"},
+                {"id": 98, "text": "Indira Gandhi"},
+                {"id": 99, "text": "Angela Merkel"},
+                {"id": 100, "text": "Golda Meir"}
+              ],
+              "answer_id": 97
+            },
+            {
+              "id": 26,
+              "text": "Where did the Industrial Revolution start?",
+              "options": [
+                {"id": 101, "text": "England"},
+                {"id": 102, "text": "France"},
+                {"id": 103, "text": "Germany"},
+                {"id": 104, "text": "USA"}
+              ],
+              "answer_id": 101
+            },
+            {
+              "id": 27,
+              "text": "Who discovered America in 1492?",
+              "options": [
+                {"id": 105, "text": "Christopher Columbus"},
+                {"id": 106, "text": "Vasco da Gama"},
+                {"id": 107, "text": "Ferdinand Magellan"},
+                {"id": 108, "text": "Marco Polo"}
+              ],
+              "answer_id": 105
+            },
+            {
+              "id": 28,
+              "text": "The Great Wall is located in which country?",
+              "options": [
+                {"id": 109, "text": "China"},
+                {"id": 110, "text": "Japan"},
+                {"id": 111, "text": "India"},
+                {"id": 112, "text": "Korea"}
+              ],
+              "answer_id": 109
+            }
+          ]
+        },
+        {
+          "id": 5,
+          "name": "Civic",
+          "questions": [
+            {
+              "id": 29,
+              "text": "What is the basic unit of government?",
+              "options": [
+                {"id": 113, "text": "Village / Local Government"},
+                {"id": 114, "text": "State Government"},
+                {"id": 115, "text": "Central Government"},
+                {"id": 116, "text": "Union Territory"}
+              ],
+              "answer_id": 113
+            },
+            {
+              "id": 30,
+              "text": "Which document defines the rights of citizens?",
+              "options": [
+                {"id": 117, "text": "Constitution"},
+                {"id": 118, "text": "Civil Code"},
+                {"id": 119, "text": "Declaration of Rights"},
+                {"id": 120, "text": "Bill of Rights"}
+              ],
+              "answer_id": 117
+            },
+            {
+              "id": 31,
+              "text": "Which of the following is a fundamental right?",
+              "options": [
+                {"id": 121, "text": "Right to Education"},
+                {"id": 122, "text": "Right to Bear Arms"},
+                {"id": 123, "text": "Right to Property"},
+                {"id": 124, "text": "Right to Privacy"}
+              ],
+              "answer_id": 121
+            },
+            {
+              "id": 32,
+              "text": "Who is the head of the state in India?",
+              "options": [
+                {"id": 125, "text": "President"},
+                {"id": 126, "text": "Prime Minister"},
+                {"id": 127, "text": "Governor"},
+                {"id": 128, "text": "Chief Justice"}
+              ],
+              "answer_id": 125
+            },
+            {
+              "id": 33,
+              "text": "What is the minimum age to vote in India?",
+              "options": [
+                {"id": 129, "text": "18"},
+                {"id": 130, "text": "21"},
+                {"id": 131, "text": "25"},
+                {"id": 132, "text": "16"}
+              ],
+              "answer_id": 129
+            },
+            {
+              "id": 34,
+              "text": "Which body makes laws in a country?",
+              "options": [
+                {"id": 133, "text": "Legislature"},
+                {"id": 134, "text": "Judiciary"},
+                {"id": 135, "text": "Executive"},
+                {"id": 136, "text": "Election Commission"}
+              ],
+              "answer_id": 133
+            },
+            {
+              "id": 35,
+              "text": "Which principle means equal treatment under law?",
+              "options": [
+                {"id": 137, "text": "Equality before Law"},
+                {"id": 138, "text": "Freedom of Speech"},
+                {"id": 139, "text": "Right to Vote"},
+                {"id": 140, "text": "Fundamental Duties"}
+              ],
+              "answer_id": 137
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

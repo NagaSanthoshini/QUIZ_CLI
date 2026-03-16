@@ -1,0 +1,30 @@
+[
+    {
+        "email": "naga",
+        "name": "naga",
+        "password": "123",
+        "role": "User",
+        "userId": 8401
+    },
+    {
+        "email": "nagasanthu",
+        "name": "nagasanthu",
+        "password": "123",
+        "role": "admin",
+        "userId": 8728
+    },
+    {
+        "email": "nehamahule",
+        "name": "nehamahule",
+        "password": "123",
+        "role": "User",
+        "userId": 6538
+    },
+    {
+        "email": "sandesh",
+        "name": "sandesh",
+        "password": "12345",
+        "role": "User",
+        "userId": 9435
+    }
+]

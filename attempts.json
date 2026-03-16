@@ -1,0 +1,80 @@
+[
+    {
+        "answers": [
+            {
+                "chosen": 1,
+                "questionId": 1
+            },
+            {
+                "chosen": 2,
+                "questionId": 2
+            },
+            {
+                "chosen": 3,
+                "questionId": 3
+            },
+            {
+                "chosen": 1,
+                "questionId": 4
+            },
+            {
+                "chosen": 2,
+                "questionId": 5
+            },
+            {
+                "chosen": 3,
+                "questionId": 6
+            },
+            {
+                "chosen": 1,
+                "questionId": 7
+            }
+        ],
+        "correct": 2,
+        "incorrect": 5,
+        "quizId": 101,
+        "score": 2,
+        "timeTaken": 6,
+        "userId": 6538,
+        "username": "nehamahule"
+    },
+    {
+        "answers": [
+            {
+                "chosen": 1,
+                "questionId": 1
+            },
+            {
+                "chosen": 4,
+                "questionId": 2
+            },
+            {
+                "chosen": 1,
+                "questionId": 3
+            },
+            {
+                "chosen": 4,
+                "questionId": 4
+            },
+            {
+                "chosen": 1,
+                "questionId": 5
+            },
+            {
+                "chosen": 1,
+                "questionId": 6
+            },
+            {
+                "chosen": 1,
+                "questionId": 7
+            }
+        ],
+        "correct": 6,
+        "incorrect": 1,
+        "quizId": 101,
+        "score": 6,
+        "timeTaken": 16,
+        "userId": 9435,
+        "username": "sandesh"
+    }
+]

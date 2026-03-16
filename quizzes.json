@@ -1,0 +1,561 @@
+[
+    {
+        "category": "Programming",
+        "createdBy": 0,
+        "description": "Preloaded quiz on C++",
+        "duration": 10,
+        "questions": [
+            {
+                "correctAnswer": 1,
+                "marks": 1,
+                "options": [
+                    "int *p;",
+                    "int p;",
+                    "int &p;",
+                    "pointer<int> p;"
+                ],
+                "questionId": 1,
+                "questionText": "Which of the following is a correct way to declare pointer in c++?"
+            },
+            {
+                "correctAnswer": 4,
+                "marks": 1,
+                "options": [
+                    "2 bytes",
+                    "4 bytes",
+                    "8 bytes",
+                    "Depends on compiler"
+                ],
+                "questionId": 2,
+                "questionText": "What is the size of the int in most 64-bit systems?"
+            },
+            {
+                "correctAnswer": 1,
+                "marks": 1,
+                "options": [
+                    "::",
+                    ".",
+                    "->",
+                    ":::"
+                ],
+                "questionId": 3,
+                "questionText": "Which operator is used for scope resolution?"
+            },
+            {
+                "correctAnswer": 4,
+                "marks": 1,
+                "options": [
+                    "private",
+                    "protected",
+                    "public",
+                    "All of the above"
+                ],
+                "questionId": 4,
+                "questionText": "Which of the following is a c++ access specifier?"
+            },
+            {
+                "correctAnswer": 1,
+                "marks": 1,
+                "options": [
+                    "Overloading",
+                    "Overriding",
+                    "Encapsulation",
+                    "Inheritance"
+                ],
+                "questionId": 5,
+                "questionText": "Which feature allows a function to have the same name with different parameters?"
+            },
+            {
+                "correctAnswer": 2,
+                "marks": 1,
+                "options": [
+                    "malloc()",
+                    "new",
+                    "alloc()",
+                    "create()"
+                ],
+                "questionId": 6,
+                "questionText": "Which is used to allocate memory dynamically in c++?"
+            },
+            {
+                "correctAnswer": 1,
+                "marks": 1,
+                "options": [
+                    "class MyClass { };",
+                    "class MyClass();",
+                    "class MyClass[];",
+                    "MyClass class { };"
+                ],
+                "questionId": 7,
+                "questionText": "What is the correct Syntax to define a class in c++?"
+            }
+        ],
+        "quizId": 101,
+        "scheduledTime": "",
+        "source": "preloaded",
+        "subCategory": "C++",
+        "title": "Programming - C++"
+    },
+    {
+        "category": "Programming",
+        "createdBy": 0,
+        "description": "Preloaded quiz on Java",
+        "duration": 10,
+        "questions": [
+            {
+                "correctAnswer": 1,
+                "marks": 1,
+                "options": [
+                    "public static void main(String[] args)",
+                    "public void main(String[] args)",
+                    "static void main(String args)",
+                    "void main(String[] args)"
+                ],
+                "questionId": 1,
+                "questionText": "Which of the following is the correct way to start the main method in Java?"
+            },
+            {
+                "correctAnswer": 1,
+                "marks": 1,
+                "options": [
+                    "extends",
+                    "implements",
+                    "inherits",
+                    "super"
+                ],
+                "questionId": 2,
+                "questionText": "Which keyword is used to inherit a class in Java?"
+            },
+            {
+                "correctAnswer": 1,
+                "marks": 1,
+                "options": [
+                    "int",
+                    "String",
+                    "ArrayList",
+                    "Object"
+                ],
+                "questionId": 3,
+                "questionText": "Which of these is a Java primitive type?"
+            },
+            {
+                "correctAnswer": 2,
+                "marks": 1,
+                "options": [
+                    "run()",
+                    "start()",
+                    "init()",
+                    "execute()"
+                ],
+                "questionId": 4,
+                "questionText": "Which method is used to start a thread in Java?"
+            },
+            {
+                "correctAnswer": 1,
+                "marks": 1,
+                "options": [
+                    "final",
+                    "static",
+                    "abstract",
+                    "private"
+                ],
+                "questionId": 5,
+                "questionText": "Which keyword is used to prevent inheritance of a class?"
+            },
+            {
+                "correctAnswer": 1,
+                "marks": 1,
+                "options": [
+                    "try-catch",
+                    "if-else",
+                    "switch-case",
+                    "throw"
+                ],
+                "questionId": 6,
+                "questionText": "Which of the following is used to handle exceptions in Java?"
+            },
+            {
+                "correctAnswer": 3,
+                "marks": 1,
+                "options": [
+                    "final",
+                    "const",
+                    "static final",
+                    "immutable"
+                ],
+                "questionId": 7,
+                "questionText": "Which of these is used to create a constant in Java?"
+            }
+        ],
+        "quizId": 102,
+        "scheduledTime": "",
+        "source": "preloaded",
+        "subCategory": "Java",
+        "title": "Programming - Java"
+    },
+    {
+        "category": "Programming",
+        "createdBy": 0,
+        "description": "Preloaded quiz on C",
+        "duration": 10,
+        "questions": [
+            {
+                "correctAnswer": 1,
+                "marks": 1,
+                "options": [
+                    "#include <stdio.h>",
+                    "#include <conio.h>",
+                    "#include <stdlib.h>",
+                    "#include <string.h>"
+                ],
+                "questionId": 1,
+                "questionText": "Which header file is needed for printf function?"
+            },
+            {
+                "correctAnswer": 1,
+                "marks": 1,
+                "options": [
+                    "&",
+                    "*",
+                    "%",
+                    "$"
+                ],
+                "questionId": 2,
+                "questionText": "Which operator is used to get the address of a variable?"
+            },
+            {
+                "correctAnswer": 4,
+                "marks": 1,
+                "options": [
+                    "for",
+                    "while",
+                    "do-while",
+                    "All of the above"
+                ],
+                "questionId": 3,
+                "questionText": "Which of these is a loop in C?"
+            },
+            {
+                "correctAnswer": 1,
+                "marks": 1,
+                "options": [
+                    "// and /* */",
+                    "# and /* */",
+                    "/* */ only",
+                    "--"
+                ],
+                "questionId": 4,
+                "questionText": "Which of these is used for comments in C?"
+            },
+            {
+                "correctAnswer": 1,
+                "marks": 1,
+                "options": [
+                    "const",
+                    "final",
+                    "define",
+                    "immutable"
+                ],
+                "questionId": 5,
+                "questionText": "Which keyword is used to define a constant in C?"
+            },
+            {
+                "correctAnswer": 3,
+                "marks": 1,
+                "options": [
+                    "malloc()",
+                    "calloc()",
+                    "Both of the above",
+                    "alloc()"
+                ],
+                "questionId": 6,
+                "questionText": "Which of these is used to allocate memory dynamically?"
+            },
+            {
+                "correctAnswer": 2,
+                "marks": 1,
+                "options": [
+                    "scanf()",
+                    "gets()",
+                    "read()",
+                    "input()"
+                ],
+                "questionId": 7,
+                "questionText": "Which function is used to read a string from the user?"
+            }
+        ],
+        "quizId": 103,
+        "scheduledTime": "",
+        "source": "preloaded",
+        "subCategory": "C",
+        "title": "Programming - C"
+    },
+    {
+        "category": "General Knowledge",
+        "createdBy": 0,
+        "description": "Preloaded quiz on History",
+        "duration": 10,
+        "questions": [
+            {
+                "correctAnswer": 1,
+                "marks": 1,
+                "options": [
+                    "George Washington",
+                    "Abraham Lincoln",
+                    "Thomas Jefferson",
+                    "John Adams"
+                ],
+                "questionId": 1,
+                "questionText": "Who was the first President of the United States?"
+            },
+            {
+                "correctAnswer": 1,
+                "marks": 1,
+                "options": [
+                    "1945",
+                    "1939",
+                    "1918",
+                    "1950"
+                ],
+                "questionId": 2,
+                "questionText": "In which year did World War II end?"
+            },
+            {
+                "correctAnswer": 1,
+                "marks": 1,
+                "options": [
+                    "Roman Empire",
+                    "Greek Empire",
+                    "Ottoman Empire",
+                    "Persian Empire"
+                ],
+                "questionId": 3,
+                "questionText": "Which empire built the Colosseum?"
+            },
+            {
+                "correctAnswer": 1,
+                "marks": 1,
+                "options": [
+                    "Margaret Thatcher",
+                    "Indira Gandhi",
+                    "Angela Merkel",
+                    "Golda Meir"
+                ],
+                "questionId": 4,
+                "questionText": "Who was known as the Iron Lady?"
+            },
+            {
+                "correctAnswer": 1,
+                "marks": 1,
+                "options": [
+                    "England",
+                    "France",
+                    "Germany",
+                    "USA"
+                ],
+                "questionId": 5,
+                "questionText": "Where did the Industrial Revolution start?"
+            },
+            {
+                "correctAnswer": 1,
+                "marks": 1,
+                "options": [
+                    "Christopher Columbus",
+                    "Vasco da Gama",
+                    "Ferdinand Magellan",
+                    "Marco Polo"
+                ],
+                "questionId": 6,
+                "questionText": "Who discovered America in 1492?"
+            },
+            {
+                "correctAnswer": 1,
+                "marks": 1,
+                "options": [
+                    "China",
+                    "Japan",
+                    "India",
+                    "Korea"
+                ],
+                "questionId": 7,
+                "questionText": "The Great Wall is located in which country?"
+            }
+        ],
+        "quizId": 204,
+        "scheduledTime": "",
+        "source": "preloaded",
+        "subCategory": "History",
+        "title": "General Knowledge - History"
+    },
+    {
+        "category": "General Knowledge",
+        "createdBy": 0,
+        "description": "Preloaded quiz on Civic",
+        "duration": 10,
+        "questions": [
+            {
+                "correctAnswer": 1,
+                "marks": 1,
+                "options": [
+                    "Village / Local Government",
+                    "State Government",
+                    "Central Government",
+                    "Union Territory"
+                ],
+                "questionId": 1,
+                "questionText": "What is the basic unit of government?"
+            },
+            {
+                "correctAnswer": 1,
+                "marks": 1,
+                "options": [
+                    "Constitution",
+                    "Civil Code",
+                    "Declaration of Rights",
+                    "Bill of Rights"
+                ],
+                "questionId": 2,
+                "questionText": "Which document defines the rights of citizens?"
+            },
+            {
+                "correctAnswer": 1,
+                "marks": 1,
+                "options": [
+                    "Right to Education",
+                    "Right to Bear Arms",
+                    "Right to Property",
+                    "Right to Privacy"
+                ],
+                "questionId": 3,
+                "questionText": "Which of the following is a fundamental right?"
+            },
+            {
+                "correctAnswer": 1,
+                "marks": 1,
+                "options": [
+                    "President",
+                    "Prime Minister",
+                    "Governor",
+                    "Chief Justice"
+                ],
+                "questionId": 4,
+                "questionText": "Who is the head of the state in India?"
+            },
+            {
+                "correctAnswer": 1,
+                "marks": 1,
+                "options": [
+                    "18",
+                    "21",
+                    "25",
+                    "16"
+                ],
+                "questionId": 5,
+                "questionText": "What is the minimum age to vote in India?"
+            },
+            {
+                "correctAnswer": 1,
+                "marks": 1,
+                "options": [
+                    "Legislature",
+                    "Judiciary",
+                    "Executive",
+                    "Election Commission"
+                ],
+                "questionId": 6,
+                "questionText": "Which body makes laws in a country?"
+            },
+            {
+                "correctAnswer": 1,
+                "marks": 1,
+                "options": [
+                    "Equality before Law",
+                    "Freedom of Speech",
+                    "Right to Vote",
+                    "Fundamental Duties"
+                ],
+                "questionId": 7,
+                "questionText": "Which principle means equal treatment under law?"
+            }
+        ],
+        "quizId": 205,
+        "scheduledTime": "",
+        "source": "preloaded",
+        "subCategory": "Civic",
+        "title": "General Knowledge - Civic"
+    },
+    {
+        "category": "Math",
+        "createdBy": 8728,
+        "description": "Add",
+        "duration": 1,
+        "questions": [
+            {
+                "correctAnswer": 1,
+                "marks": 1,
+                "options": [
+                    "188",
+                    "189",
+                    "187",
+                    "32"
+                ],
+                "questionId": 1,
+                "questionText": "2*99"
+            }
+        ],
+        "quizId": 9122,
+        "scheduledTime": "2026-03-16 19:00",
+        "source": "admin",
+        "subCategory": "Add",
+        "title": "Add "
+    },
+    {
+        "category": "math",
+        "createdBy": 8728,
+        "description": "Addition",
+        "duration": 1,
+        "questions": [
+            {
+                "correctAnswer": 1,
+                "marks": 1,
+                "options": [
+                    "55",
+                    "22",
+                    "53",
+                    "234"
+                ],
+                "questionId": 1,
+                "questionText": "23+32"
+            },
+            {
+                "correctAnswer": 1,
+                "marks": 1,
+                "options": [
+                    "42",
+                    "44",
+                    "23",
+                    "2"
+                ],
+                "questionId": 2,
+                "questionText": "21+21"
+            },
+            {
+                "correctAnswer": 2,
+                "marks": 1,
+                "options": [
+                    "23",
+                    "25",
+                    "23",
+                    "345"
+                ],
+                "questionId": 3,
+                "questionText": "13+12"
+            }
+        ],
+        "quizId": 7470,
+        "scheduledTime": "",
+        "source": "admin",
+        "subCategory": "math",
+        "title": "Addition"
+    }
+]
